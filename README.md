@@ -46,7 +46,7 @@ As conexões foram configuradas seguindo as cores dos jumpers utilizados na mont
 ```cpp
 /*
  * Projeto: Monitor de Distância com Sensor Ultrassônico
- * Autores: Vitor Miguel, Kauan, Davi
+ * Autores: Vitor Miguel, Kauan, Davi de Almeida
  * Instituição: Fieb Aldeia da Serra
  */
 
